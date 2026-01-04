@@ -12,6 +12,7 @@ Topics:
 
 Run this file: python lessons/01_core_python/01_variables_and_types.py
 """
+from tokenize import String
 
 # ============================================================
 # 1. VARIABLES - No type declaration needed!
@@ -163,23 +164,23 @@ print("EXERCISES - Uncomment and complete!")
 print("=" * 50)
 
 # Exercise 1: Create variables for a product
-# product_name = ???
-# product_price = ???
-# in_stock = ???
-# print(f"Product: {product_name}, Price: ${product_price}, In Stock: {in_stock}")
+product_name = "Amazon"
+product_price = 25.2
+in_stock = 15
+print(f"Product: {product_name}, Price: ${product_price}, In Stock: {in_stock}")
 
 # Exercise 2: Convert and calculate
-# price_str = "49.99"
-# quantity_str = "3"
-# # Convert to numbers and calculate total
-# total = ???
-# print(f"Total: ${total}")
+price_str = "49.99"
+quantity_str = "3"
+# Convert to numbers and calculate total
+total = float(price_str) * int(quantity_str)
+print(f"Total: ${total}")
 
 # Exercise 3: Check types
-# value = "100"
-# # Check if value is a string, then convert to int
-# if isinstance(value, ???):
-#     number = ???
-#     print(f"Converted: {number}, type: {type(number)}")
+value = "100"
+# Check if value is a string, then convert to int
+if isinstance(value, str):
+    number = int(value)
+    print(f"Converted: {number}, type: {type(number)}")
 
 print("\n✅ Lesson 1 Complete! Run the exercises above.")

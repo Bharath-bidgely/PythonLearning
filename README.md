@@ -21,9 +21,9 @@ deactivate
 | Day | Topic | File | Status |
 |-----|-------|------|--------|
 | 1 | Variables & Data Types | `lessons/01_core_python/01_variables_and_types.py` | ✅ |
-| 2 | Operators | `lessons/01_core_python/02_operators.py` | ⬜ |
-| 3 | Strings | `lessons/01_core_python/03_strings.py` | ⬜ |
-| 4 | Lists & Tuples | `lessons/01_core_python/04_lists_tuples.py` | ⬜ |
+| 2 | Operators | `lessons/01_core_python/02_operators.py` | ✅ |
+| 3 | Strings | `lessons/01_core_python/03_strings.py` | ✅ |
+| 4 | Lists & Tuples | `lessons/01_core_python/04_lists_tuples.py` | ✅ |
 | 5 | Dictionaries & Sets | `lessons/01_core_python/05_dicts_sets.py` | ⬜ |
 | 6 | Conditionals | `lessons/01_core_python/06_conditionals.py` | ⬜ |
 | 7 | Loops | `lessons/01_core_python/07_loops.py` | ⬜ |
