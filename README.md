@@ -48,13 +48,21 @@ deactivate
 | FastAPI Advanced | `lessons/03_backend/03_fastapi_advanced.py` | ⬜ |
 | SQLAlchemy | `lessons/03_backend/04_sqlalchemy.py` | ⬜ |
 
-### Module 4: AI/ML (Weeks 7-8)
-| Topic | File | Status |
-|-------|------|--------|
-| Scikit-learn | `lessons/04_ai_ml/01_sklearn.py` | ⬜ |
-| LangChain Deep Dive | `lessons/04_ai_ml/02_langchain.py` | ⬜ |
-| RAG & Embeddings | `lessons/04_ai_ml/03_rag.py` | ⬜ |
-| LangGraph | `lessons/04_ai_ml/04_langgraph.py` | ⬜ |
+### Module 4: AI/ML - LLM & Agentic AI (Weeks 7-10)
+**Focus: Modern LLM frameworks, agents, and production APIs (NOT traditional ML)**
+
+| Phase | Topic | Lessons | Status |
+|-------|-------|---------|--------|
+| 0 | FastAPI Foundation | 31-33 | 🔜 |
+| 1 | LLM Fundamentals | 34-37 | 🔜 |
+| 2 | Vector & Embeddings | 38-40 | 🔜 |
+| 3 | LangChain Ecosystem | 41-44 | 🔜 |
+| 4 | Multi-Agent Systems | 45-47 | 🔜 |
+| 5 | MCP & Production | 48-50 | 🔜 |
+
+**Tech Stack:** FastAPI, OpenAI, Anthropic, AWS Bedrock, LangChain, LangGraph, LangSmith, CrewAI, MCP, Pinecone, ChromaDB, FAISS
+
+**See `AI_ML_TRACK_PLAN.md` for complete curriculum!**
 
 ### Module 5: Automation (Week 9)
 | Topic | File | Status |
